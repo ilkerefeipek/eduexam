@@ -1,0 +1,90 @@
+/* EduExam — minimal stil iskeleti
+ Tam tasarım Bootstrap 5 + AdminLTE 3 ile gelir. */
+:root {
+ --c-primary: #1F4E79;
+ --c-accent: #2E75B6;
+ --c-bg: #F5F7FA;
+ --c-text: #1f2937;
+}
+* { box-sizing: border-box; }
+body {
+ margin: 0;
+ font-family: 'Inter', system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+ background: var(--c-bg);
+ color: var(--c-text);
+}.app-header,.app-footer {
+ padding: 16px 24px;
+ background: var(--c-primary);
+ color: #fff;
+}.app-main { max-width: 960px; margin: 32px auto; padding: 0 16px; }.welcome h1 { color: var(--c-primary); margin-top: 0; }.welcome-nav a {
+ display: inline-block;
+ padding: 8px 16px;
+ margin-right: 8px;
+ background: var(--c-accent);
+ color: #fff;
+ text-decoration: none;
+ border-radius: 4px;
+}.setup-note { color: #6b7280; font-style: italic; }
+
+/* === Auth pages === */.auth-page {
+ max-width: 420px;
+ margin: 32px auto;
+ padding: 24px;
+ background: #fff;
+ border-radius: 8px;
+ box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}.auth-page h1 {
+ color: var(--c-primary);
+ margin-top: 0;
+}.auth-page label {
+ display: block;
+ margin-top: 12px;
+ font-weight: 600;
+ font-size: 14px;
+}.auth-page label small {
+ font-weight: 400;
+ color: #6b7280;
+}.auth-page input[type="text"],.auth-page input[type="email"],.auth-page input[type="password"] {
+ width: 100%;
+ padding: 8px 12px;
+ margin-top: 4px;
+ border: 1px solid #d1d5db;
+ border-radius: 4px;
+ font-size: 15px;
+ font-family: inherit;
+}.auth-page input:focus {
+ outline: 2px solid var(--c-accent);
+ outline-offset: 1px;
+ border-color: var(--c-accent);
+}.auth-page button[type="submit"] {
+ margin-top: 16px;
+ padding: 10px 24px;
+ background: var(--c-primary);
+ color: #fff;
+ border: none;
+ border-radius: 4px;
+ font-size: 15px;
+ font-weight: 600;
+ cursor: pointer;
+}.auth-page button[type="submit"]:hover {
+ background: var(--c-accent);
+}
+
+/* === Flash mesajları === */.alert {
+ padding: 10px 14px;
+ margin: 8px 0;
+ border-radius: 4px;
+ font-size: 14px;
+}.alert-success {
+ background: #ecfdf5;
+ color: #065f46;
+ border: 1px solid #6ee7b7;
+}.alert-error {
+ background: #fef2f2;
+ color: #991b1b;
+ border: 1px solid #fca5a5;
+}.alert-info {
+ background: #eff6ff;
+ color: #1e3a8a;
+ border: 1px solid #93c5fd;
+}

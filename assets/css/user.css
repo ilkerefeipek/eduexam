@@ -1,0 +1,205 @@
+/* EduExam ogrenci tema — Bootstrap 5 + design system DESIGN.md'ye uyumlu */
+:root {
+  --c-primary:    #1F4E79;
+  --c-accent:     #2E75B6;
+  --c-bg:         #F5F7FA;
+  --c-surface:    #FCFCFD;
+  --c-text:       #1F2937;
+  --c-text-muted: #6B7280;
+  --c-border:     #E5E7EB;
+  --c-success:    #065F46;
+  --c-danger:     #991B1B;
+  --c-warning:    #92400E;
+
+  --fs-display: 28px;
+  --fs-h1:      22px;
+  --fs-h2:      18px;
+  --fs-body:    14px;
+  --fs-small:   12px;
+
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --shadow-1: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.user-shell {
+  background-color: var(--c-bg);
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: var(--fs-body);
+  color: var(--c-text);
+  min-height: 100dvh;
+}
+.user-navbar {
+  background-color: var(--c-primary);
+  box-shadow: var(--shadow-1);
+}
+.user-navbar .navbar-brand,
+.user-navbar .nav-link,
+.user-navbar .dropdown-toggle {
+  color: rgba(255,255,255,0.92);
+}
+.user-navbar .nav-link.active,
+.user-navbar .nav-link:hover {
+  color: #fff;
+  background-color: rgba(255,255,255,0.08);
+  border-radius: 4px;
+}
+.user-navbar .navbar-toggler {
+  border-color: rgba(255,255,255,0.4);
+}
+.user-navbar .navbar-toggler-icon {
+  filter: invert(1) opacity(0.9);
+}
+.user-main h1 {
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  color: var(--c-text);
+  margin-bottom: var(--space-4);
+}
+.user-main h2 {
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  margin: var(--space-5) 0 var(--space-3);
+}
+
+/* Hero */
+.user-hero {
+  background: var(--c-primary);
+  color: #fff;
+  border-radius: 12px;
+  padding: var(--space-5) var(--space-6);
+  margin-bottom: var(--space-6);
+}
+.user-hero h1 {
+  color: #fff;
+  margin-bottom: var(--space-2);
+}
+.user-hero p {
+  color: rgba(255,255,255,0.85);
+  margin-bottom: var(--space-4);
+}
+.user-hero .btn {
+  background: #fff;
+  color: var(--c-primary);
+  font-weight: 600;
+  border: 0;
+}
+.user-hero .btn:hover {
+  background: var(--c-accent);
+  color: #fff;
+}
+
+/* Exam card */
+.exam-card {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  padding: var(--space-4) var(--space-5);
+  box-shadow: var(--shadow-1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 120ms;
+}
+.exam-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.exam-card__title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--c-text);
+  margin: 0 0 var(--space-2);
+}
+.exam-card__meta {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-3);
+  font-size: var(--fs-small);
+  color: var(--c-text-muted);
+}
+.exam-card__category {
+  display: inline-block;
+  padding: 2px var(--space-2);
+  border-radius: 4px;
+  background: #E1ECF5;
+  color: var(--c-primary);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  margin-bottom: var(--space-2);
+}
+.exam-card__actions {
+  margin-top: auto;
+}
+.exam-card--completed {
+  opacity: 0.85;
+}
+
+/* Result row */
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--c-border);
+}
+.result-row:last-child { border-bottom: 0; }
+.result-row__score {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+.result-row__score--pass { color: var(--c-success); }
+.result-row__score--fail { color: var(--c-danger); }
+
+/* Stat tile */
+.stat-tile {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  padding: var(--space-4);
+  box-shadow: var(--shadow-1);
+  text-align: center;
+}
+.stat-tile__value {
+  font-size: var(--fs-display);
+  font-weight: 700;
+  color: var(--c-primary);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+.stat-tile__label {
+  font-size: var(--fs-small);
+  color: var(--c-text-muted);
+}
+
+/* Exam start rules */
+.exam-start-rules {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  padding: var(--space-5);
+  box-shadow: var(--shadow-1);
+}
+.exam-start-rules dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-2) var(--space-4);
+}
+.exam-start-rules dt {
+  font-weight: 600;
+  color: var(--c-text-muted);
+}
+.exam-start-rules dd { margin: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

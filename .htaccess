@@ -1,0 +1,10 @@
+# EduExam — temel Apache güvenlik kuralları (root)
+Options -Indexes
+ServerSignature Off
+
+<FilesMatch "\.(sql|md|log|bak|local\.php)$">
+    Require all denied
+</FilesMatch>
+
+# Hassas dizinler kendi .htaccess'leri ile kapatılır (config/, data/, docs/, tests/).
+# DirectoryMatch directive .htaccess'te kullanılamadığı için bu yaklaşım gereklidir.

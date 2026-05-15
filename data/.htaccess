@@ -1,0 +1,2 @@
+# data/ dizinine doğrudan HTTP erişimi yasak (schema.sql, seed.sql sızdırma)
+Require all denied

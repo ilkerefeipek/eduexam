@@ -1,0 +1,164 @@
+/* EduExam admin tema override — design system DESIGN.md'ye uyumlu */
+:root {
+  --c-primary:    #1F4E79;
+  --c-accent:     #2E75B6;
+  --c-bg:         #F5F7FA;
+  --c-surface:    #FCFCFD;
+  --c-text:       #1F2937;
+  --c-text-muted: #6B7280;
+  --c-border:     #E5E7EB;
+  --c-success:    #065F46;
+  --c-danger:     #991B1B;
+  --c-warning:    #92400E;
+
+  --fs-display: 28px;
+  --fs-h1:      22px;
+  --fs-h2:      18px;
+  --fs-body:    14px;
+  --fs-small:   12px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-8: 48px;
+
+  --shadow-1: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-modal: 0 12px 28px rgba(0,0,0,0.18);
+}
+
+/* Sidebar dark primary override */
+.main-sidebar.sidebar-dark-primary { background-color: var(--c-primary); }
+.brand-link { background-color: var(--c-primary) !important; }
+.brand-text { color: #fff; letter-spacing: 0.4px; font-size: 18px; }
+.nav-sidebar > .nav-item > .nav-link.active {
+  background-color: var(--c-accent) !important;
+  color: #fff !important;
+}
+.nav-sidebar > .nav-item > .nav-link:hover {
+  background-color: rgba(255,255,255,0.06);
+}
+
+/* Content */
+.content-wrapper { background-color: var(--c-bg); }
+.content { padding-top: var(--space-4); padding-bottom: var(--space-6); }
+.main-footer {
+  background-color: var(--c-surface);
+  border-top: 1px solid var(--c-border);
+  color: var(--c-text-muted);
+}
+
+/* Tipografi */
+body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; font-size: var(--fs-body); color: var(--c-text); }
+h1 { font-size: var(--fs-h1); font-weight: 700; margin-bottom: var(--space-4); color: var(--c-text); }
+h2 { font-size: var(--fs-h2); font-weight: 600; margin: var(--space-5) 0 var(--space-3); }
+
+/* Dashboard summary cards */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+.summary-card {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  padding: var(--space-4) var(--space-5);
+  box-shadow: var(--shadow-1);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 120ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.summary-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+.summary-card__icon {
+  width: 40px; height: 40px;
+  display: grid; place-items: center;
+  border-radius: 8px;
+  background: #E1ECF5;
+  color: var(--c-primary);
+  font-size: 22px;
+}
+.summary-card__value {
+  font-size: var(--fs-display);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--c-primary);
+  font-variant-numeric: tabular-nums;
+}
+.summary-card__label {
+  font-size: var(--fs-small);
+  color: var(--c-text-muted);
+}
+
+/* Tablolar */
+.table { font-size: var(--fs-body); }
+.table thead th {
+  background: #ECEFF3;
+  border-bottom: 1px solid var(--c-border);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  color: var(--c-text-muted);
+}
+.table tbody tr { transition: background-color 120ms ease-out; }
+.table tbody tr:hover { background: #F0F2F6; }
+
+/* Status badge */
+.status-badge {
+  display: inline-block;
+  padding: 2px var(--space-2);
+  border-radius: 4px;
+  font-size: var(--fs-small);
+  font-weight: 600;
+}
+.status-badge--draft  { background: #FEF3C7; color: var(--c-warning); }
+.status-badge--active { background: #D1FAE5; color: var(--c-success); }
+.status-badge--closed { background: var(--c-border); color: var(--c-text-muted); }
+
+/* Forms */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--c-accent);
+  box-shadow: 0 0 0 2px rgba(46, 117, 182, 0.25);
+}
+.btn-primary {
+  background: var(--c-primary);
+  border-color: var(--c-primary);
+  font-weight: 600;
+}
+.btn-primary:hover, .btn-primary:focus {
+  background: var(--c-accent);
+  border-color: var(--c-accent);
+}
+.btn-danger {
+  background: #FEE2E2;
+  color: var(--c-danger);
+  border: 1px solid #FCA5A5;
+  font-weight: 600;
+}
+.btn-danger:hover {
+  background: #FECACA;
+  color: var(--c-danger);
+}
+
+/* Question item card */
+.question-item {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: 6px;
+  padding: var(--space-3) var(--space-4);
+}
+
+/* prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

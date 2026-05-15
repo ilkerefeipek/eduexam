@@ -1,0 +1,41 @@
+{
+  "exam": {
+    "id": 1,
+    "title": "JavaScript Temelleri Quiz",
+    "category": "Programlama",
+    "duration_minutes": 30,
+    "pass_score": 60,
+    "questions": [
+      {
+        "id": 1,
+        "text": "JavaScript'te değişken tanımlamak için kullanılmayan anahtar sözcük hangisidir?",
+        "options": { "A": "var", "B": "let", "C": "const", "D": "define" },
+        "correct": "D"
+      },
+      {
+        "id": 2,
+        "text": "'==' ve '===' operatörleri arasındaki temel fark nedir?",
+        "options": { "A": "Hiç fark yok", "B": "Tip kontrolü", "C": "Sıralama", "D": "Atama" },
+        "correct": "B"
+      },
+      {
+        "id": 3,
+        "text": "Aşağıdakilerden hangisi bir JavaScript veri tipi DEĞİLDİR?",
+        "options": { "A": "string", "B": "integer", "C": "boolean", "D": "undefined" },
+        "correct": "B"
+      },
+      {
+        "id": 4,
+        "text": "Bir diziye eleman EKLEMEK için kullanılan method hangisidir?",
+        "options": { "A": "push()", "B": "pop()", "C": "shift()", "D": "slice()" },
+        "correct": "A"
+      },
+      {
+        "id": 5,
+        "text": "'typeof null' ifadesinin sonucu nedir?",
+        "options": { "A": "'null'", "B": "'undefined'", "C": "'object'", "D": "'boolean'" },
+        "correct": "C"
+      }
+    ]
+  }
+}

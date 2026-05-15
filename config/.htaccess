@@ -1,0 +1,2 @@
+# config/ dizinine doğrudan HTTP erişimi yasak
+Require all denied
